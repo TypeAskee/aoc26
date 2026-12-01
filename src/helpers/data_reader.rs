@@ -4,7 +4,7 @@ use std::{
 };
 
 pub fn read_data(&day: &u8, data_type: String) -> io::Result<Vec<String>> {
-    let kind = if data_type == "real" { "real" } else { "fake" };
+    let kind = if data_type == "r" { "real" } else { "fake" };
     let filename = format!("data/{kind}{day}");
 
     println!("input filename: {filename}");
