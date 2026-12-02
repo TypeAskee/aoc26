@@ -17,6 +17,7 @@ fn main() -> io::Result<()> {
     match args.name.as_str() {
         "0" => days::zero::run(args.data_type),
         "1" => days::one::run(args.data_type),
+        "2" => days::two::run(args.data_type),
         _ => {
             println!("You have to run a specific day!");
             Ok(())
